@@ -1,0 +1,33 @@
+2026-03-27 14:37:10.972 [INFO ] [org.openhab.core.Activator          ] - Starting openHAB 4.3.0 (Release Build)
+2026-03-27 14:37:12.098 [WARN ] [core.karaf.internal.FeatureInstaller] - The transformation add-on 'javascript' does not exist - ignoring it.
+2026-03-27 14:37:12.101 [WARN ] [core.karaf.internal.FeatureInstaller] - The ui add-on 'webui' does not exist - ignoring it.
+2026-03-27 14:37:12.449 [WARN ] [.core.internal.folder.FolderObserver] - Directory 'scripts' does not exist in '/openhab/conf'. Please check your configuration settings!
+2026-03-27 14:37:12.449 [WARN ] [.core.internal.folder.FolderObserver] - Directory 'persistence' does not exist in '/openhab/conf'. Please check your configuration settings!
+2026-03-27 14:37:12.449 [WARN ] [.core.internal.folder.FolderObserver] - Directory 'sitemaps' does not exist in '/openhab/conf'. Please check your configuration settings!
+2026-03-27 14:37:12.450 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'semantic_iot.items'
+2026-03-27 14:37:12.696 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'http-demo.things'
+2026-03-27 14:37:12.973 [WARN ] [ity.CommunityMarketplaceAddonService] - Unable to retrieve marketplace add-ons: java.lang.IllegalStateException: Expected a string but was BEGIN_OBJECT at line 1 column 21137 path $.topic_list.topics[1].tags[0]
+2026-03-27 14:37:13.401 [INFO ] [.core.model.lsp.internal.ModelServer] - Started Language Server Protocol (LSP) service on port 5007
+2026-03-27 14:37:19.325 [WARN ] [ty.util.ssl.SslContextFactory.config] - Trusting all certificates configured for Client@581f90a8[provider=null,keyStore=null,trustStore=null]
+2026-03-27 14:37:19.326 [WARN ] [ty.util.ssl.SslContextFactory.config] - No Client EndPointIdentificationAlgorithm configured for Client@581f90a8[provider=null,keyStore=null,trustStore=null]
+2026-03-27 14:37:19.381 [INFO ] [nding.http.internal.HttpThingHandler] - Using the secure client for thing 'http:url:temperatureApi'.
+2026-03-27 14:37:19.481 [INFO ] [ab.ui.habpanel.internal.HABPanelTile] - Started HABPanel at /habpanel
+2026-03-27 14:37:19.857 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: not authorized. Reconnecting after 1943 ms.
+2026-03-27 14:37:21.171 [INFO ] [e.automation.internal.RuleEngineImpl] - Rule engine started.
+2026-03-27 14:37:21.915 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: try again in 58 seconds. Reconnecting after 4387 ms.
+2026-03-27 14:37:26.379 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: try again in 53 seconds. Reconnecting after 11007 ms.
+2026-03-27 14:37:37.466 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: try again in 42 seconds. Reconnecting after 25023 ms.
+2026-03-27 14:38:02.566 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: try again in 17 seconds. Reconnecting after 40924 ms.
+2026-03-27 14:38:12.093 [WARN ] [core.karaf.internal.FeatureInstaller] - The transformation add-on 'javascript' does not exist - ignoring it.
+2026-03-27 14:38:12.096 [WARN ] [core.karaf.internal.FeatureInstaller] - The ui add-on 'webui' does not exist - ignoring it.
+2026-03-27 14:38:43.677 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: not authorized. Reconnecting after 44480 ms.
+2026-03-27 14:39:28.232 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: try again in 15 seconds. Reconnecting after 60000 ms.
+2026-03-27 14:40:28.342 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: not authorized. Reconnecting after 60000 ms.
+2026-03-27 14:41:28.427 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: not authorized. Reconnecting after 60000 ms.
+2026-03-27 14:42:28.599 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: not authorized. Reconnecting after 60000 ms.
+2026-03-27 14:43:28.708 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: not authorized. Reconnecting after 60000 ms.
+2026-03-27 14:44:28.838 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: not authorized. Reconnecting after 60000 ms.
+2026-03-27 14:45:29.015 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: not authorized. Reconnecting after 60000 ms.
+2026-03-27 14:46:29.100 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: not authorized. Reconnecting after 60000 ms.
+2026-03-27 14:47:29.247 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: not authorized. Reconnecting after 60000 ms.
+2026-03-27 14:48:29.337 [WARN ] [io.openhabcloud.internal.CloudClient] - Error connecting to the openHAB Cloud instance: not authorized. Reconnecting after 60000 ms.

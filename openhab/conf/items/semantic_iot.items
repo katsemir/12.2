@@ -1,0 +1,23 @@
+// ==============================
+// Semantic IoT demo for OpenHAB
+// ==============================
+
+Group gHome "Home" ["Location"]
+Group gLivingRoom "Living Room" (gHome) ["LivingRoom"]
+Group gLights "Lights" (gLivingRoom) ["Equipment"]
+Group gSensors "Sensors" (gLivingRoom) ["Equipment"]
+
+// Sensor: temperature
+Number TemperatureSensor "Temperature [%.1f °C]" (gSensors) ["Point", "Measurement", "Temperature"]
+  { wot="type=property,capability=temperature,observable=true,location=LivingRoom",
+    ssn="type=sosa:Sensor,observes=Temperature" }
+
+// Actuator: smart lamp
+Switch SmartLamp "Smart Lamp" (gLights) ["Point", "Control", "Light"]
+  { wot="type=property-action,capability=light,onAction=toggle,location=LivingRoom",
+    ssn="type=sosa:Actuator,actsOn=Light" }
+
+// Optional event-like item
+String MotionEvent "Motion Event [%s]" (gSensors) ["Point", "Status"]
+  { wot="type=event,capability=motion,location=LivingRoom",
+    ssn="type=sosa:Sensor,observes=Motion" }

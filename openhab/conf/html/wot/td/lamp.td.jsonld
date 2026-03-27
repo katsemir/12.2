@@ -1,0 +1,53 @@
+{
+  "@context": [
+    "https://www.w3.org/2022/wot/td/v1.1",
+    "http://localhost:8080/static/wot/context/wot-context.jsonld"
+  ],
+  "id": "urn:openhab:thing:SmartLamp",
+  "title": "SmartLamp",
+  "@type": ["Thing", "sosa:Actuator"],
+  "description": "Auto-generated WoT Thing Description for SmartLamp",
+  "securityDefinitions": {
+    "nosec_sc": {
+      "scheme": "nosec"
+    }
+  },
+  "security": ["nosec_sc"],
+  "properties": {
+    "state": {
+      "title": "SmartLamp state",
+      "type": "string",
+      "readOnly": false,
+      "forms": [
+        {
+          "href": "http://localhost:8080/rest/items/SmartLamp/state",
+          "contentType": "text/plain",
+          "htv:methodName": "GET"
+        }
+      ]
+    }
+  },
+  "actions": {
+    "toggle": {
+      "title": "Toggle SmartLamp",
+      "forms": [
+        {
+          "href": "http://localhost:8080/rest/items/SmartLamp",
+          "contentType": "text/plain",
+          "htv:methodName": "POST"
+        }
+      ],
+      "input": {
+        "type": "string",
+        "enum": ["ON", "OFF"]
+      }
+    }
+  },
+  "links": [
+    {
+      "rel": "directory",
+      "href": "http://localhost:8080/static/wot/index.json",
+      "type": "application/json"
+    }
+  ]
+}

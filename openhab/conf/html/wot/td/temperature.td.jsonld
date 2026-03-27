@@ -1,0 +1,37 @@
+{
+  "@context": [
+    "https://www.w3.org/2022/wot/td/v1.1",
+    "http://localhost:8080/static/wot/context/wot-context.jsonld"
+  ],
+  "id": "urn:openhab:thing:TemperatureSensor",
+  "title": "TemperatureSensor",
+  "@type": ["Thing", "sosa:Sensor"],
+  "description": "Auto-generated WoT Thing Description for TemperatureSensor",
+  "securityDefinitions": {
+    "nosec_sc": {
+      "scheme": "nosec"
+    }
+  },
+  "security": ["nosec_sc"],
+  "properties": {
+    "state": {
+      "title": "TemperatureSensor state",
+      "type": "number",
+      "readOnly": true,
+      "forms": [
+        {
+          "href": "http://localhost:8080/rest/items/TemperatureSensor/state",
+          "contentType": "text/plain",
+          "htv:methodName": "GET"
+        }
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "directory",
+      "href": "http://localhost:8080/static/wot/index.json",
+      "type": "application/json"
+    }
+  ]
+}

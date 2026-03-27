@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "ssn": "http://www.w3.org/ns/ssn/",
+    "schema": "https://schema.org/",
+    "loc": "https://example.org/location#",
+    "cap": "https://example.org/capability#",
+    "temperature": "cap:temperature",
+    "light": "cap:light",
+    "motion": "cap:motion",
+    "LivingRoom": "loc:LivingRoom"
+  }
+}

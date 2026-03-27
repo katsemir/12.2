@@ -1,0 +1,26 @@
+{
+  "directory": "openHAB TD Directory",
+  "generatedAt": "2026-03-27T10:00:00Z",
+  "things": [
+    {
+      "title": "TemperatureSensor",
+      "type": ["Thing", "sosa:Sensor"],
+      "location": "LivingRoom",
+      "capabilities": ["temperature", "read"],
+      "td": "/static/wot/td/temperature.td.jsonld"
+    },
+    {
+      "title": "SmartLamp",
+      "type": ["Thing", "sosa:Actuator"],
+      "location": "LivingRoom",
+      "capabilities": ["light", "read", "write", "toggle"],
+      "td": "/static/wot/td/lamp.td.jsonld"
+    }
+  ],
+  "links": [
+    {
+      "rel": "self",
+      "href": "/static/wot/index.json"
+    }
+  ]
+}

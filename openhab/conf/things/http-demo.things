@@ -1,0 +1,4 @@
+Thing http:url:temperatureApi "Temperature Demo API" [ baseURL="https://postman-echo.com" ] {
+  Channels:
+    Type string : sample "Sample HTTP Channel" [ stateExtension="/get?temp=22" ]
+}

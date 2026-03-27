@@ -1,0 +1,26 @@
+{
+  "maxim": {
+    "class": "org.openhab.core.auth.ManagedUser",
+    "value": {
+      "name": "maxim",
+      "passwordHash": "IDidseukXgo2NKBMi/NCSqWByIuk7Tz/6ja7j6zV4L+ZGyhhT6X3aPpT2887PnA+dO/X2YZa4xLfaNyEQz7TGA\u003d\u003d",
+      "passwordSalt": "+dLxd0Ljsbht9DK2QZYcTRjMkR5ShiT/z+GT1bOkuO996YBbBzBQ7PPKa5d2sq+fIy5+gTqd9ib43WCk0wA3jQ\u003d\u003d",
+      "roles": [
+        "administrator"
+      ],
+      "sessions": [
+        {
+          "sessionId": "c3c7e5d0-eeb1-4e83-9bcd-a737fe9076ba",
+          "refreshToken": "8edd075a029c4ffe9da4b76247aaf130",
+          "createdTime": "Mar 27, 2026, 2:30:50 PM",
+          "lastRefreshTime": "Mar 27, 2026, 2:30:50 PM",
+          "clientId": "http://localhost:8080",
+          "redirectUri": "http://localhost:8080",
+          "scope": "admin",
+          "sessionCookie": true
+        }
+      ],
+      "apiTokens": []
+    }
+  }
+}
